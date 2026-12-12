@@ -6,7 +6,7 @@
 
 Find out which factors (academic scores, work experience, specialisation, and so on) relate most to **placement** and **salary**, explore the data with background **SQL** reports, translate cryptic column codes automatically using a **local LLM** (or built-in data profiler), and estimate a student's chances with a **prediction model**. All of it runs in one interactive Streamlit dashboard.
 
-The project is built on the [Campus Recruitment dataset](https://www.kaggle.com/datasets/benroshan/factors-affecting-campus-placement) by Ben Roshan (Kaggle), but it is not tied to it: **upload any student table and the app adapts to the columns it finds.**
+The project is built on the [Campus Recruitment dataset](https://www.kaggle.com/datasets/benroshan/factors-affecting-campus-placement) (Kaggle), but it is not tied to it: **upload any student table and the app adapts to the columns it finds.**
 
 **Topics:** DBMS (SQLite, SQL analysis) and Machine Learning (scikit-learn)
 
@@ -111,4 +111,4 @@ Tests check column detection, ID-column removal, that SQL results match pandas, 
 
 ## Credits
 
-Dataset: *Campus Recruitment* by Ben Roshan, Kaggle (https://www.kaggle.com/datasets/benroshan/factors-affecting-campus-placement). 
+Dataset: *Campus Recruitment*, Kaggle (https://www.kaggle.com/datasets/benroshan/factors-affecting-campus-placement). 
