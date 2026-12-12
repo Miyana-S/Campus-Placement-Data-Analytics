@@ -2,7 +2,7 @@
 
 > **Live Interactive Dashboard:** 
 >
-> [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)]
+> [![Open in Streamlit](https://campus-placement-data-analytics.streamlit.app/)]
 
 Find out which factors (academic scores, work experience, specialisation, and so on) relate most to **placement** and **salary**, explore the data with background **SQL** reports, translate cryptic column codes automatically using a **local LLM** (or built-in data profiler), and estimate a student's chances with a **prediction model**. All of it runs in one interactive Streamlit dashboard.
 
