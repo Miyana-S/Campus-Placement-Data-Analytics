@@ -1,8 +1,8 @@
 # Campus Placement Data Analytics
 
-> **Live Interactive Dashboard:** Replace `YOUR_STREAMLIT_APP_URL` below with your deployed link from Streamlit Community Cloud so anyone can launch the app in one click:
+> **Live Interactive Dashboard:** 
 >
-> [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](YOUR_STREAMLIT_APP_URL)
+> [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)]
 
 Find out which factors (academic scores, work experience, specialisation, and so on) relate most to **placement** and **salary**, explore the data with background **SQL** reports, translate cryptic column codes automatically using a **local LLM** (or built-in data profiler), and estimate a student's chances with a **prediction model**. All of it runs in one interactive Streamlit dashboard.
 
@@ -20,29 +20,20 @@ The project is built on the [Campus Recruitment dataset](https://www.kaggle.com/
 | Prediction Model | Compares Logistic Regression, Random Forest and Gradient Boosting with both stakeholder summaries and full technical metrics + salary model |
 | Predict a Student | Interactive student simulator with placement probability, expected salary, and plain-English explanation of key strengths/watch areas |
 
-## Deploy on Streamlit Community Cloud (Free)
-
-So visitors can click the link at the top of this README and use the dashboard immediately:
-
-1. Push your latest commits to GitHub (`main` branch).
-2. Go to [share.streamlit.io](https://share.streamlit.io), sign in with GitHub, and click **New app**.
-3. Select repository `Miyana-S/Campus-Placement-Data-Analysis`, branch `main`, and main file path `app.py`, then click **Deploy**.
-4. Copy the generated `https://...streamlit.app` URL and replace `YOUR_STREAMLIT_APP_URL` at the top of `README.md`.
-
 > **Note on Local LLM:** When running locally with [Ollama](https://ollama.com/) active (`http://localhost:11434`), the app automatically uses your local LLM to interpret column abbreviations. When deployed on Streamlit Community Cloud (where no local Ollama daemon runs), it automatically uses the built-in data-driven semantic profiler and starts directly with interactive demo data (or any uploaded CSV/Excel file).
 
 ## Run it locally
 
 ```bash
-git clone https://github.com/Miyana-S/Campus-Placement-Data-Analysis.git
-cd Campus-Placement-Data-Analysis
+git clone https://github.com/Miyana-S/Campus-Placement-Data-Analytics.git
+cd Campus-Placement-Data-Analytics
 python -m venv .venv
 # Windows: .venv\Scripts\activate      Mac/Linux: source .venv/bin/activate
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
-The dataset file `Placement_Data_Full_Class.csv` goes in the `data/` folder. If it is missing, the sidebar still offers file upload and a synthetic demo dataset.
+The sidebar offers file upload and a synthetic demo dataset.
 
 ## Using your own dataset
 
